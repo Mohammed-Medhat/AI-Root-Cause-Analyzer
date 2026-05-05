@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Root Cause Analyzer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h2>NeuroRCA</h2>
+            </div>
+            
+            <nav class="nav-menu">
+                <button class="nav-item active" data-tab="analyzer">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    <span>Analyzer</span>
+                </button>
+                <button class="nav-item" data-tab="feedback">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <span>Review Queue</span>
+                    <span class="badge" id="pending-badge">0</span>
+                </button>
+                <button class="nav-item" data-tab="stats">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>System Stats</span>
+                </button>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="status-indicator">
+                    <div class="pulse-dot"></div>
+                    <span>System Online</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <h1 id="page-title">Root Cause Analyzer</h1>
+                <div class="header-actions">
+                    <button class="icon-btn"><i class="fa-solid fa-bell"></i></button>
+                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                </div>
+            </header>
+
+            <div class="view-container">
+                <!-- Tab: Analyzer -->
+                <section id="analyzer" class="view-section active">
+                    <div class="card glass-card">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-terminal"></i> Incident Input</h3>
+                            <p class="subtitle">Describe the symptoms, logs, and metrics of the incident.</p>
+                        </div>
+                        <div class="card-body">
+                            <textarea id="symptoms-input" placeholder="e.g. adservice is crashing repeatedly with out-of-memory errors on node-pool-1. CPU usage spiked to 100% just before the crash..." rows="5"></textarea>
+                            <div class="actions-row">
+                                <button id="analyze-btn" class="btn btn-primary">
+                                    <i class="fa-solid fa-bolt"></i> Analyze Incident
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="loading-state" class="loading-container hidden">
+                        <div class="loader">
+                            <div class="loader-circle"></div>
+                            <div class="loader-circle"></div>
+                            <div class="loader-circle"></div>
+                        </div>
+                        <p>Correlating symptoms with knowledge base...</p>
+                    </div>
+
+                    <div id="results-container" class="results-container hidden">
+                        <div class="card glass-card result-card">
+                            <div class="card-header result-header">
+                                <h3><i class="fa-solid fa-file-waveform"></i> AI Diagnosis</h3>
+                                <div class="feedback-actions">
+                                    <span class="feedback-prompt">Was this accurate?</span>
+                                    <button class="btn-icon" id="btn-thumb-up" title="Accurate"><i class="fa-solid fa-thumbs-up"></i></button>
+                                    <button class="btn-icon" id="btn-thumb-down" title="Inaccurate"><i class="fa-solid fa-thumbs-down"></i></button>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="diagnosis-content markdown-body" id="diagnosis-text">
+                                    <!-- Markdown content goes here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab: Feedback Review -->
+                <section id="feedback" class="view-section hidden">
+                    <div class="header-with-actions">
+                        <div>
+                            <h2>Pending Review</h2>
+                            <p class="subtitle">Approve AI RCA corrections to ingest into the Vector Database.</p>
+                        </div>
+                        <button class="btn btn-secondary" onclick="loadPendingFeedback()"><i class="fa-solid fa-rotate-right"></i> Refresh</button>
+                    </div>
+                    
+                    <div id="feedback-list" class="feedback-grid">
+                        <!-- Dynamic feedback cards -->
+                    </div>
+                </section>
+
+                <!-- Tab: System Stats -->
+                <section id="stats" class="view-section hidden">
+                    <h2 class="mb-20">Knowledge Base Telemetry</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-database"></i></div>
+                            <div class="stat-details">
+                                <h4 class="stat-title">Total Incidents</h4>
+                                <p class="stat-value" id="stat-total-incidents">--</p>
+                            </div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon purple"><i class="fa-solid fa-check-double"></i></div>
+                            <div class="stat-details">
+                                <h4 class="stat-title">Approved Feedback</h4>
+                                <p class="stat-value" id="stat-approved">--</p>
+                            </div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon orange"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                            <div class="stat-details">
+                                <h4 class="stat-title">Pending Review</h4>
+                                <p class="stat-value" id="stat-pending">--</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal for Feedback Correction -->
+    <div id="correction-modal" class="modal-overlay hidden">
+        <div class="modal glass-modal">
+            <div class="modal-header">
+                <h3>Provide Correction</h3>
+                <button class="btn-close" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body">
+                <p class="mb-15">Please correct the AI's diagnosis so the system can learn from its mistake.</p>
+                
+                <div class="form-group">
+                    <label>Corrected Root Cause</label>
+                    <textarea id="correction-root-cause" rows="3" placeholder="What was the actual root cause?"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>Corrected Fix</label>
+                    <textarea id="correction-fix" rows="3" placeholder="How was it actually fixed?"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Additional Notes (Optional)</label>
+                    <input type="text" id="correction-notes" class="input-field" placeholder="Any other context...">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="btn-cancel-correction">Cancel</button>
+                <button class="btn btn-primary" id="btn-submit-correction">Submit Correction</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/static/app.js"></script>
+</body>
+</html>

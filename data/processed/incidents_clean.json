@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "rcaeval-ob-adservice-cpu-1",
+    "source": "rcaeval",
+    "symptoms": "adservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "adservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on adservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on adservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-cpu-2",
+    "source": "rcaeval",
+    "symptoms": "adservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "adservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on adservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on adservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-cpu-3",
+    "source": "rcaeval",
+    "symptoms": "adservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "adservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on adservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on adservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-cpu-4",
+    "source": "rcaeval",
+    "symptoms": "adservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "adservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on adservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on adservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-cpu-5",
+    "source": "rcaeval",
+    "symptoms": "adservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "adservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on adservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on adservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-delay-1",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on adservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "adservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on adservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on adservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-delay-2",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on adservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "adservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on adservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on adservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-delay-3",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on adservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "adservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on adservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on adservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-delay-4",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on adservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "adservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on adservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on adservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-delay-5",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on adservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "adservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on adservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on adservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-disk-1",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on adservice, CPU elevated to 29%, service degraded after 3 minutes",
+    "service": "adservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on adservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on adservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-disk-2",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on adservice, CPU elevated to 29%, service degraded after 3 minutes",
+    "service": "adservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on adservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on adservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-disk-3",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on adservice, CPU elevated to 29%, service degraded after 3 minutes",
+    "service": "adservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on adservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on adservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-disk-4",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on adservice, CPU elevated to 29%, service degraded after 3 minutes",
+    "service": "adservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on adservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on adservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-disk-5",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on adservice, CPU elevated to 29%, service degraded after 3 minutes",
+    "service": "adservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on adservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on adservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-loss-1",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on adservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "adservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on adservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on adservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-loss-2",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on adservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "adservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on adservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on adservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-loss-3",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on adservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "adservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on adservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on adservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-loss-4",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on adservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "adservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on adservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on adservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-loss-5",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on adservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "adservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on adservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on adservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-mem-1",
+    "source": "rcaeval",
+    "symptoms": "adservice memory usage climbing to 95%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "adservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on adservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart adservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/adservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-mem-2",
+    "source": "rcaeval",
+    "symptoms": "adservice memory usage climbing to 93%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "adservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on adservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart adservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/adservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-mem-3",
+    "source": "rcaeval",
+    "symptoms": "adservice memory usage climbing to 95%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "adservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on adservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart adservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/adservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-mem-4",
+    "source": "rcaeval",
+    "symptoms": "adservice memory usage climbing to 95%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "adservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on adservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart adservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/adservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-adservice-mem-5",
+    "source": "rcaeval",
+    "symptoms": "adservice memory usage climbing to 93%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "adservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on adservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart adservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/adservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "adservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-cpu-1",
+    "source": "rcaeval",
+    "symptoms": "cartservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "cartservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on cartservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on cartservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-cpu-2",
+    "source": "rcaeval",
+    "symptoms": "cartservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "cartservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on cartservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on cartservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-cpu-3",
+    "source": "rcaeval",
+    "symptoms": "cartservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "cartservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on cartservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on cartservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-cpu-4",
+    "source": "rcaeval",
+    "symptoms": "cartservice CPU spiking to 99%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "cartservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on cartservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on cartservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-cpu-5",
+    "source": "rcaeval",
+    "symptoms": "cartservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "cartservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on cartservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on cartservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-delay-1",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on cartservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on cartservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on cartservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-delay-2",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on cartservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on cartservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on cartservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-delay-3",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on cartservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on cartservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on cartservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-delay-4",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on cartservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on cartservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on cartservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-delay-5",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on cartservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on cartservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on cartservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-disk-1",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on cartservice, CPU elevated to 30%, service degraded after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on cartservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on cartservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-disk-2",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on cartservice, CPU elevated to 30%, service degraded after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on cartservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on cartservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-disk-3",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on cartservice, CPU elevated to 30%, service degraded after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on cartservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on cartservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-disk-4",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on cartservice, CPU elevated to 30%, service degraded after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on cartservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on cartservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-disk-5",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on cartservice, CPU elevated to 30%, service degraded after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on cartservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on cartservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-loss-1",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on cartservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on cartservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on cartservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-loss-2",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on cartservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on cartservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on cartservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-loss-3",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on cartservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on cartservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on cartservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-loss-4",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on cartservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on cartservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on cartservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-loss-5",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on cartservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on cartservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on cartservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-mem-1",
+    "source": "rcaeval",
+    "symptoms": "cartservice memory usage climbing to 92%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on cartservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart cartservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/cartservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-mem-2",
+    "source": "rcaeval",
+    "symptoms": "cartservice memory usage climbing to 90%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on cartservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart cartservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/cartservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-mem-3",
+    "source": "rcaeval",
+    "symptoms": "cartservice memory usage climbing to 90%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on cartservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart cartservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/cartservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-mem-4",
+    "source": "rcaeval",
+    "symptoms": "cartservice memory usage climbing to 92%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on cartservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart cartservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/cartservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-cartservice-mem-5",
+    "source": "rcaeval",
+    "symptoms": "cartservice memory usage climbing to 90%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "cartservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on cartservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart cartservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/cartservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "cartservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-cpu-1",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "checkoutservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on checkoutservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on checkoutservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-cpu-2",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "checkoutservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on checkoutservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on checkoutservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-cpu-3",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "checkoutservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on checkoutservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on checkoutservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-cpu-4",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "checkoutservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on checkoutservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on checkoutservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-cpu-5",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "checkoutservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on checkoutservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on checkoutservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-delay-1",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on checkoutservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on checkoutservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on checkoutservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-delay-2",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on checkoutservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on checkoutservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on checkoutservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-delay-3",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on checkoutservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on checkoutservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on checkoutservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-delay-4",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on checkoutservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on checkoutservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on checkoutservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-delay-5",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on checkoutservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on checkoutservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on checkoutservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-disk-1",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on checkoutservice, CPU elevated to 29%, service degraded after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on checkoutservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on checkoutservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-disk-2",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on checkoutservice, CPU elevated to 29%, service degraded after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on checkoutservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on checkoutservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-disk-3",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on checkoutservice, CPU elevated to 28%, service degraded after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on checkoutservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on checkoutservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-disk-4",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on checkoutservice, CPU elevated to 28%, service degraded after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on checkoutservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on checkoutservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-disk-5",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on checkoutservice, CPU elevated to 28%, service degraded after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on checkoutservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on checkoutservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-loss-1",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on checkoutservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on checkoutservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on checkoutservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-loss-2",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on checkoutservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on checkoutservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on checkoutservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-loss-3",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on checkoutservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on checkoutservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on checkoutservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-loss-4",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on checkoutservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on checkoutservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on checkoutservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-loss-5",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on checkoutservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on checkoutservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on checkoutservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-mem-1",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice memory usage climbing to 90%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on checkoutservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart checkoutservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/checkoutservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-mem-2",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice memory usage climbing to 90%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on checkoutservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart checkoutservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/checkoutservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-mem-3",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice memory usage climbing to 84%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on checkoutservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart checkoutservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/checkoutservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-mem-4",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice memory usage climbing to 87%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on checkoutservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart checkoutservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/checkoutservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-checkoutservice-mem-5",
+    "source": "rcaeval",
+    "symptoms": "checkoutservice memory usage climbing to 90%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "checkoutservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on checkoutservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart checkoutservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/checkoutservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "checkoutservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-cpu-1",
+    "source": "rcaeval",
+    "symptoms": "currencyservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "currencyservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on currencyservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on currencyservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-cpu-2",
+    "source": "rcaeval",
+    "symptoms": "currencyservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "currencyservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on currencyservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on currencyservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-cpu-3",
+    "source": "rcaeval",
+    "symptoms": "currencyservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "currencyservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on currencyservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on currencyservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-cpu-4",
+    "source": "rcaeval",
+    "symptoms": "currencyservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "currencyservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on currencyservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on currencyservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-cpu-5",
+    "source": "rcaeval",
+    "symptoms": "currencyservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "currencyservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on currencyservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on currencyservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-delay-1",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on currencyservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on currencyservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on currencyservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-delay-2",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on currencyservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on currencyservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on currencyservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-delay-3",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on currencyservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on currencyservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on currencyservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-delay-4",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on currencyservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on currencyservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on currencyservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-delay-5",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on currencyservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on currencyservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on currencyservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-disk-1",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on currencyservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on currencyservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on currencyservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-disk-2",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on currencyservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on currencyservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on currencyservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-disk-3",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on currencyservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on currencyservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on currencyservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-disk-4",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on currencyservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on currencyservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on currencyservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-disk-5",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on currencyservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on currencyservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on currencyservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-loss-1",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on currencyservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on currencyservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on currencyservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-loss-2",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on currencyservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on currencyservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on currencyservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-loss-3",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on currencyservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on currencyservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on currencyservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-loss-4",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on currencyservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on currencyservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on currencyservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-loss-5",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on currencyservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on currencyservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on currencyservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-mem-1",
+    "source": "rcaeval",
+    "symptoms": "currencyservice memory usage climbing to 92%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on currencyservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart currencyservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/currencyservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-mem-2",
+    "source": "rcaeval",
+    "symptoms": "currencyservice memory usage climbing to 92%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on currencyservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart currencyservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/currencyservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-mem-3",
+    "source": "rcaeval",
+    "symptoms": "currencyservice memory usage climbing to 94%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on currencyservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart currencyservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/currencyservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-mem-4",
+    "source": "rcaeval",
+    "symptoms": "currencyservice memory usage climbing to 91%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on currencyservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart currencyservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/currencyservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-currencyservice-mem-5",
+    "source": "rcaeval",
+    "symptoms": "currencyservice memory usage climbing to 87%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "currencyservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on currencyservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart currencyservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/currencyservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "currencyservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-cpu-1",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "productcatalogservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on productcatalogservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on productcatalogservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-cpu-2",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "productcatalogservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on productcatalogservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on productcatalogservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-cpu-3",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "productcatalogservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on productcatalogservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on productcatalogservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-cpu-4",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice CPU spiking to 100%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "productcatalogservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on productcatalogservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on productcatalogservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-cpu-5",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice CPU spiking to 99%, downstream services experiencing elevated response times, error rate rising 3 minutes after fault injection",
+    "service": "productcatalogservice",
+    "fault_type": "cpu",
+    "severity": "high",
+    "root_cause": "CPU saturation on productcatalogservice caused by runaway process or resource contention, cascading latency to dependent services",
+    "fix": "identify and kill runaway process on productcatalogservice pod, or scale horizontally with kubectl scale",
+    "fix_type": "scale",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "cpu",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-delay-1",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on productcatalogservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on productcatalogservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on productcatalogservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-delay-2",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on productcatalogservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on productcatalogservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on productcatalogservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-delay-3",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on productcatalogservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on productcatalogservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on productcatalogservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-delay-4",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on productcatalogservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on productcatalogservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on productcatalogservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-delay-5",
+    "source": "rcaeval",
+    "symptoms": "network delay injected on productcatalogservice, latency spike to 1500ms, downstream services timing out after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "delay",
+    "severity": "medium",
+    "root_cause": "Network delay fault on productcatalogservice causing timeout cascades across dependent microservices",
+    "fix": "remove network policy or traffic shaping rule causing delay on productcatalogservice",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "delay",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-disk-1",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on productcatalogservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on productcatalogservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on productcatalogservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-disk-2",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on productcatalogservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on productcatalogservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on productcatalogservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-disk-3",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on productcatalogservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on productcatalogservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on productcatalogservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-disk-4",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on productcatalogservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on productcatalogservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on productcatalogservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-disk-5",
+    "source": "rcaeval",
+    "symptoms": "disk I/O saturation on productcatalogservice, CPU elevated to 20%, service degraded after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "disk",
+    "severity": "medium",
+    "root_cause": "Disk I/O bottleneck on productcatalogservice starving CPU and causing service degradation",
+    "fix": "clear disk space or expand PVC on productcatalogservice, check for log accumulation",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "disk",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-loss-1",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on productcatalogservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on productcatalogservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on productcatalogservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-loss-2",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on productcatalogservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on productcatalogservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on productcatalogservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-loss-3",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on productcatalogservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on productcatalogservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on productcatalogservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-loss-4",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on productcatalogservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on productcatalogservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on productcatalogservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-loss-5",
+    "source": "rcaeval",
+    "symptoms": "packet loss injected on productcatalogservice, intermittent errors appearing, frontend error rate rising after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "loss",
+    "severity": "medium",
+    "root_cause": "Packet loss on productcatalogservice network interface causing intermittent failures and retry storms",
+    "fix": "restore network policy on productcatalogservice, check CNI plugin status",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "loss",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-mem-1",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice memory usage climbing to 91%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on productcatalogservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart productcatalogservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/productcatalogservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-mem-2",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice memory usage climbing to 93%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on productcatalogservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart productcatalogservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/productcatalogservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-mem-3",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice memory usage climbing to 91%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on productcatalogservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart productcatalogservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/productcatalogservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-mem-4",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice memory usage climbing to 94%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on productcatalogservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart productcatalogservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/productcatalogservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "rcaeval-ob-productcatalogservice-mem-5",
+    "source": "rcaeval",
+    "symptoms": "productcatalogservice memory usage climbing to 92%, response times increasing, OOMKill risk after 3 minutes",
+    "service": "productcatalogservice",
+    "fault_type": "mem",
+    "severity": "high",
+    "root_cause": "Memory exhaustion on productcatalogservice - likely memory leak or insufficient limits, causing OOM pressure",
+    "fix": "restart productcatalogservice pod to clear memory, then investigate leak - kubectl rollout restart deployment/productcatalogservice",
+    "fix_type": "rollback",
+    "outcome": "resolved",
+    "tags": [
+      "productcatalogservice",
+      "mem",
+      "microservice",
+      "online-boutique"
+    ]
+  },
+  {
+    "id": "loghub-apache-e3",
+    "source": "loghub-apache",
+    "symptoms": "Apache mod_jk child workerEnv entering error state repeatedly, JK connector failures accumulating (539 occurrences in log)",
+    "service": "apache",
+    "fault_type": "service-error",
+    "severity": "high",
+    "root_cause": "mod_jk worker process crashed or became unresponsive, connector reporting error state",
+    "fix": "restart Apache service and check mod_jk configuration - service apache2 restart",
+    "fix_type": "restart",
+    "outcome": "resolved",
+    "tags": [
+      "apache",
+      "mod_jk",
+      "worker",
+      "connector"
+    ]
+  },
+  {
+    "id": "loghub-apache-e4",
+    "source": "loghub-apache",
+    "symptoms": "Apache returning 403 Forbidden - directory index access blocked by server rule, client requests rejected (32 occurrences in log)",
+    "service": "apache",
+    "fault_type": "service-error",
+    "severity": "medium",
+    "root_cause": "directory listing disabled via Options -Indexes in Apache config, or incorrect DocumentRoot permissions",
+    "fix": "check Apache config for Options directive and file system permissions on target directory",
+    "fix_type": "investigate",
+    "outcome": "resolved",
+    "tags": [
+      "apache",
+      "403",
+      "permissions",
+      "config"
+    ]
+  },
+  {
+    "id": "loghub-apache-e5",
+    "source": "loghub-apache",
+    "symptoms": "Apache mod_jk init failure - child process not found in scoreboard, connector initialisation failing (12 occurrences in log)",
+    "service": "apache",
+    "fault_type": "service-error",
+    "severity": "high",
+    "root_cause": "mod_jk scoreboard corruption or child process terminated unexpectedly during startup",
+    "fix": "restart Apache, clear mod_jk scoreboard file, verify worker configuration in workers.properties",
+    "fix_type": "restart",
+    "outcome": "resolved",
+    "tags": [
+      "apache",
+      "mod_jk",
+      "init",
+      "scoreboard"
+    ]
+  }
+]
