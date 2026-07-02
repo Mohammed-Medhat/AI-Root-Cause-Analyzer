@@ -1,19 +1,37 @@
-# Core LLM & RAG
-langchain>=0.3.0
-langchain-google-genai>=2.0.0
-langchain-chroma>=0.2.0
-langchain-core>=0.3.0
+# ============================================================
+# NeuroRCA — Requirements (v2, pinned for compatibility)
+# ============================================================
 
-# Vector database
-chromadb>=0.5.0
+# Core LLM & RAG (pinned to avoid langchain-core 1.x conflicts)
+langchain>=0.3.0,<0.4.0
+langchain-core>=0.3.72,<0.4.0
+langchain-google-genai>=2.0.0,<3.0.0
+langchain-openai>=0.2.0,<0.3.0
+langchain-anthropic>=0.3.0,<0.4.0
+
+# LangGraph — agentic loop
+langgraph>=0.2.0,<0.3.0
+
+# Vector database (Qdrant Cloud)
+langchain-qdrant>=0.2.0,<0.3.0
+qdrant-client>=1.9.0
 
 # Embeddings
 google-generativeai>=0.8.0
+
+# Ragas — RAG evaluation
+ragas>=0.2.0
+datasets>=2.14.0
 
 # Backend
 fastapi>=0.115.0
 uvicorn>=0.30.0
 pydantic>=2.0.0
+python-multipart>=0.0.9
+
+# Billing — Stripe
+stripe>=11.0.0
+aiosqlite>=0.20.0
 
 # Data processing
 pandas>=2.0.0

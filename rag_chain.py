@@ -2,7 +2,8 @@ from dotenv import load_dotenv
 import os
 
 from langchain_google_genai import GoogleGenerativeAIEmbeddings, ChatGoogleGenerativeAI
-from langchain_chroma import Chroma
+from langchain_qdrant import QdrantVectorStore
+from qdrant_client import QdrantClient
 
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
@@ -13,9 +14,12 @@ from langchain_core.runnables import RunnableLambda, RunnablePassthrough
 # =========================
 load_dotenv()
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
+QDRANT_URL = os.getenv("QDRANT_URL")
+QDRANT_API_KEY = os.getenv("QDRANT_API_KEY")
+COLLECTION_NAME = "incidents"
 
 # =========================
-# 2. Embeddings (SAME as ingest.py)
+# 2. Embeddings
 # =========================
 embeddings = GoogleGenerativeAIEmbeddings(
     model="models/gemini-embedding-001",
@@ -23,12 +27,17 @@ embeddings = GoogleGenerativeAIEmbeddings(
 )
 
 # =========================
-# 3. Load vector store
+# 3. Load vector store (Qdrant Cloud)
 # =========================
-vectorstore = Chroma(
-    persist_directory="./chroma_db",
-    embedding_function=embeddings,
-    collection_name="incidents"
+client = QdrantClient(
+    url=QDRANT_URL,
+    api_key=QDRANT_API_KEY,
+)
+
+vectorstore = QdrantVectorStore(
+    client=client,
+    collection_name=COLLECTION_NAME,
+    embedding=embeddings,
 )
 
 # =========================

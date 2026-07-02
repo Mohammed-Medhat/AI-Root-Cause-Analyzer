@@ -1,0 +1,14 @@
+[
+    {
+        "analysis_id": "test-analysis-123",
+        "original_symptoms": "adservice is crashing repeatedly with out-of-memory errors.",
+        "ai_diagnosis": "OOM due to memory leak",
+        "rating": "thumbs_down",
+        "corrected_root_cause": "adservice heap limit set too low",
+        "corrected_fix": "Increase JVM max heap size via environment variables",
+        "user_notes": "Tested locally",
+        "id": "a43e870f-6f46-4769-a6ba-3dd15970c039",
+        "status": "approved",
+        "created_at": "2026-07-01T20:52:30.929551"
+    }
+]

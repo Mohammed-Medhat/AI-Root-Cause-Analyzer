@@ -3,128 +3,299 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Root Cause Analyzer</title>
+    <title>NeuroRCA — AI Root Cause Analyzer</title>
+    <meta name="description" content="AI-powered incident root cause analysis using LangGraph, Qdrant, and multi-model LLMs. Instantly diagnose DevOps and SRE incidents.">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/static/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
     <div class="app-container">
-        <!-- Sidebar Navigation -->
+
+        <!-- ── Sidebar Navigation ───────────────────────────────────── -->
         <aside class="sidebar">
             <div class="brand">
-                <div class="logo">
-                    <i class="fa-solid fa-microchip"></i>
+                <div class="logo-mark">
+                    <i class="fa-solid fa-brain"></i>
                 </div>
-                <h2>NeuroRCA</h2>
+                <div class="brand-text">
+                    <h2>NeuroRCA</h2>
+                    <span class="brand-sub">AI Root Cause Analyzer</span>
+                </div>
             </div>
-            
+
             <nav class="nav-menu">
-                <button class="nav-item active" data-tab="analyzer">
+                <button class="nav-item active" data-tab="analyzer" id="nav-analyzer">
                     <i class="fa-solid fa-magnifying-glass-chart"></i>
                     <span>Analyzer</span>
                 </button>
-                <button class="nav-item" data-tab="feedback">
+                <button class="nav-item" data-tab="evaluation" id="nav-evaluation">
+                    <i class="fa-solid fa-flask-vial"></i>
+                    <span>Evaluation</span>
+                    <span class="nav-badge ragas-badge" id="eval-badge" title="Avg Faithfulness"></span>
+                </button>
+                <button class="nav-item" data-tab="feedback" id="nav-feedback">
                     <i class="fa-solid fa-clipboard-check"></i>
                     <span>Review Queue</span>
-                    <span class="badge" id="pending-badge">0</span>
+                    <span class="nav-badge" id="pending-badge">0</span>
                 </button>
-                <button class="nav-item" data-tab="stats">
+                <button class="nav-item" data-tab="stats" id="nav-stats">
                     <i class="fa-solid fa-chart-pie"></i>
                     <span>System Stats</span>
                 </button>
+                <button class="nav-item" data-tab="pricing" id="nav-pricing">
+                    <i class="fa-solid fa-rocket"></i>
+                    <span>Upgrade</span>
+                </button>
             </nav>
-            
+
             <div class="sidebar-footer">
+                <!-- Plan Badge -->
+                <div class="plan-badge" id="plan-badge">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span id="plan-label">Free Plan</span>
+                </div>
+
+                <!-- Usage bar (free tier) -->
+                <div class="usage-bar-container" id="usage-bar-wrap">
+                    <div class="usage-bar-label">
+                        <span>Daily usage</span>
+                        <span id="usage-count">0 / 10</span>
+                    </div>
+                    <div class="usage-bar">
+                        <div class="usage-fill" id="usage-fill" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <!-- Status -->
                 <div class="status-indicator">
                     <div class="pulse-dot"></div>
                     <span>System Online</span>
                 </div>
+
+                <!-- Settings gear -->
+                <button class="btn-gear" id="btn-settings" title="Model Settings">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Model Settings</span>
+                </button>
             </div>
         </aside>
 
-        <!-- Main Content -->
+        <!-- ── Main Content ─────────────────────────────────────────── -->
         <main class="main-content">
             <header class="top-header">
-                <h1 id="page-title">Root Cause Analyzer</h1>
+                <div class="header-left">
+                    <h1 id="page-title">Root Cause Analyzer</h1>
+                    <span class="page-subtitle" id="page-subtitle">Agentic LangGraph · Qdrant Cloud · Multi-Model</span>
+                </div>
                 <div class="header-actions">
-                    <button class="icon-btn"><i class="fa-solid fa-bell"></i></button>
-                    <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                    <div id="header-provider-chip" class="provider-chip">
+                        <i class="fa-brands fa-google"></i>
+                        <span>Gemini Flash</span>
+                    </div>
+                    <button class="icon-btn" id="btn-header-settings" title="Model Settings">
+                        <i class="fa-solid fa-sliders"></i>
+                    </button>
                 </div>
             </header>
 
             <div class="view-container">
-                <!-- Tab: Analyzer -->
+
+                <!-- ── Tab: Analyzer ─────────────────────────────────── -->
                 <section id="analyzer" class="view-section active">
+
+                    <!-- Upgrade banner (shown when near limit) -->
+                    <div id="upgrade-banner" class="upgrade-banner hidden">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        <span><strong id="banner-text">8 of 10 free analyses used today.</strong> Upgrade to Pro for unlimited access.</span>
+                        <button class="btn btn-upgrade-sm" onclick="switchTab('pricing')">Upgrade →</button>
+                        <button class="btn-icon-sm" id="btn-dismiss-banner">✕</button>
+                    </div>
+
+                    <!-- Input card -->
                     <div class="card glass-card">
                         <div class="card-header">
                             <h3><i class="fa-solid fa-terminal"></i> Incident Input</h3>
-                            <p class="subtitle">Describe the symptoms, logs, and metrics of the incident.</p>
+                            <p class="subtitle">Describe symptoms, logs, metrics, or error traces of the incident.</p>
                         </div>
                         <div class="card-body">
-                            <textarea id="symptoms-input" placeholder="e.g. adservice is crashing repeatedly with out-of-memory errors on node-pool-1. CPU usage spiked to 100% just before the crash..." rows="5"></textarea>
+                            <textarea id="symptoms-input" placeholder="e.g. adservice is crashing repeatedly with out-of-memory errors on node-pool-1. CPU usage spiked to 100% just before the crash. Memory limits are set to 512Mi. Pod restarted 7 times in the last hour..." rows="5"></textarea>
                             <div class="actions-row">
                                 <button id="analyze-btn" class="btn btn-primary">
                                     <i class="fa-solid fa-bolt"></i> Analyze Incident
                                 </button>
+                                <div class="analyze-meta" id="analyze-meta">
+                                    <span class="meta-chip" id="meta-provider-chip">
+                                        <i class="fa-brands fa-google"></i> Google Gemini
+                                    </span>
+                                </div>
                             </div>
                         </div>
                     </div>
 
+                    <!-- Loading state — shows agent step progress -->
                     <div id="loading-state" class="loading-container hidden">
-                        <div class="loader">
-                            <div class="loader-circle"></div>
-                            <div class="loader-circle"></div>
-                            <div class="loader-circle"></div>
+                        <div class="agent-steps">
+                            <div class="agent-step" id="step-retrieve">
+                                <div class="step-icon"><i class="fa-solid fa-database"></i></div>
+                                <div class="step-label">Retrieving similar incidents from Qdrant…</div>
+                                <div class="step-spinner"></div>
+                            </div>
+                            <div class="agent-step dim" id="step-grade">
+                                <div class="step-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                                <div class="step-label">Grading relevance…</div>
+                            </div>
+                            <div class="agent-step dim" id="step-analyze">
+                                <div class="step-icon"><i class="fa-solid fa-brain"></i></div>
+                                <div class="step-label">Generating RCA…</div>
+                            </div>
+                            <div class="agent-step dim" id="step-verify">
+                                <div class="step-icon"><i class="fa-solid fa-shield-check"></i></div>
+                                <div class="step-label">Verifying grounding…</div>
+                            </div>
+                            <div class="agent-step dim" id="step-finalize">
+                                <div class="step-icon"><i class="fa-solid fa-flag-checkered"></i></div>
+                                <div class="step-label">Finalizing…</div>
+                            </div>
                         </div>
-                        <p>Correlating symptoms with knowledge base...</p>
                     </div>
 
+                    <!-- Results -->
                     <div id="results-container" class="results-container hidden">
                         <div class="card glass-card result-card">
                             <div class="card-header result-header">
-                                <h3><i class="fa-solid fa-file-waveform"></i> AI Diagnosis</h3>
+                                <div class="result-meta">
+                                    <h3><i class="fa-solid fa-file-waveform"></i> AI Diagnosis</h3>
+                                    <div class="result-chips" id="result-chips">
+                                        <!-- Populated by JS: confidence, trace, grounding -->
+                                    </div>
+                                </div>
                                 <div class="feedback-actions">
-                                    <span class="feedback-prompt">Was this accurate?</span>
-                                    <button class="btn-icon" id="btn-thumb-up" title="Accurate"><i class="fa-solid fa-thumbs-up"></i></button>
-                                    <button class="btn-icon" id="btn-thumb-down" title="Inaccurate"><i class="fa-solid fa-thumbs-down"></i></button>
+                                    <span class="feedback-prompt">Accurate?</span>
+                                    <button class="btn-icon" id="btn-thumb-up" title="Accurate">
+                                        <i class="fa-solid fa-thumbs-up"></i>
+                                    </button>
+                                    <button class="btn-icon" id="btn-thumb-down" title="Inaccurate">
+                                        <i class="fa-solid fa-thumbs-down"></i>
+                                    </button>
                                 </div>
                             </div>
                             <div class="card-body">
-                                <div class="diagnosis-content markdown-body" id="diagnosis-text">
-                                    <!-- Markdown content goes here -->
-                                </div>
+                                <div class="diagnosis-content markdown-body" id="diagnosis-text"></div>
                             </div>
                         </div>
                     </div>
                 </section>
 
-                <!-- Tab: Feedback Review -->
-                <section id="feedback" class="view-section hidden">
-                    <div class="header-with-actions">
-                        <div>
-                            <h2>Pending Review</h2>
-                            <p class="subtitle">Approve AI RCA corrections to ingest into the Vector Database.</p>
-                        </div>
-                        <button class="btn btn-secondary" onclick="loadPendingFeedback()"><i class="fa-solid fa-rotate-right"></i> Refresh</button>
+                <!-- ── Tab: Evaluation (Ragas) ────────────────────────── -->
+                <section id="evaluation" class="view-section">
+                    <div class="section-intro">
+                        <h2>RAG Evaluation Dashboard</h2>
+                        <p class="subtitle">Powered by <strong>Ragas</strong> — automated quality scoring for every analysis. Scores update after each run.</p>
                     </div>
-                    
-                    <div id="feedback-list" class="feedback-grid">
-                        <!-- Dynamic feedback cards -->
+
+                    <div class="eval-grid">
+                        <div class="eval-card glass-card" id="eval-faithfulness">
+                            <div class="eval-icon-wrap" style="--eval-color: #6ee7b7">
+                                <i class="fa-solid fa-anchor"></i>
+                            </div>
+                            <div class="eval-details">
+                                <h4>Faithfulness</h4>
+                                <p class="eval-score" id="score-faithfulness">--</p>
+                                <p class="eval-desc">Is the answer grounded in the retrieved context? High score = no hallucination.</p>
+                            </div>
+                            <div class="eval-sparkbar">
+                                <div class="sparkbar-fill" id="bar-faithfulness" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="eval-card glass-card" id="eval-relevancy">
+                            <div class="eval-icon-wrap" style="--eval-color: #93c5fd">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                            <div class="eval-details">
+                                <h4>Answer Relevancy</h4>
+                                <p class="eval-score" id="score-relevancy">--</p>
+                                <p class="eval-desc">Does the answer directly address the incident symptoms? Measures response precision.</p>
+                            </div>
+                            <div class="eval-sparkbar">
+                                <div class="sparkbar-fill" id="bar-relevancy" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="eval-card glass-card" id="eval-precision">
+                            <div class="eval-icon-wrap" style="--eval-color: #f9a8d4">
+                                <i class="fa-solid fa-crosshairs"></i>
+                            </div>
+                            <div class="eval-details">
+                                <h4>Context Precision</h4>
+                                <p class="eval-score" id="score-precision">--</p>
+                                <p class="eval-desc">Are the retrieved incidents focused on what's needed? Measures retrieval quality.</p>
+                            </div>
+                            <div class="eval-sparkbar">
+                                <div class="sparkbar-fill" id="bar-precision" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="eval-meta glass-card">
+                        <div class="eval-meta-row">
+                            <div class="eval-meta-item">
+                                <span class="meta-label">Total Evaluations</span>
+                                <span class="meta-value" id="eval-total">--</span>
+                            </div>
+                            <div class="eval-meta-item">
+                                <span class="meta-label">Last Evaluated</span>
+                                <span class="meta-value" id="eval-last-updated">--</span>
+                            </div>
+                            <div class="eval-meta-item">
+                                <span class="meta-label">Judge Model</span>
+                                <span class="meta-value">Gemini 2.0 Flash</span>
+                            </div>
+                            <div class="eval-meta-item">
+                                <span class="meta-label">Framework</span>
+                                <span class="meta-value ragas-tag">Ragas v0.2</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="eval-empty-state" id="eval-empty" style="display:none;">
+                        <i class="fa-solid fa-flask-vial"></i>
+                        <h3>No evaluations yet</h3>
+                        <p>Run your first analysis to start collecting Ragas scores. Each analysis is automatically evaluated in the background.</p>
+                        <button class="btn btn-secondary" onclick="switchTab('analyzer')">
+                            <i class="fa-solid fa-arrow-left"></i> Go to Analyzer
+                        </button>
                     </div>
                 </section>
 
-                <!-- Tab: System Stats -->
-                <section id="stats" class="view-section hidden">
-                    <h2 class="mb-20">Knowledge Base Telemetry</h2>
+                <!-- ── Tab: Feedback Review ──────────────────────────── -->
+                <section id="feedback" class="view-section">
+                    <div class="header-with-actions">
+                        <div>
+                            <h2>Pending Review</h2>
+                            <p class="subtitle">Approve AI RCA corrections to ingest them into Qdrant.</p>
+                        </div>
+                        <button class="btn btn-secondary" onclick="loadPendingFeedback()">
+                            <i class="fa-solid fa-rotate-right"></i> Refresh
+                        </button>
+                    </div>
+                    <div id="feedback-list" class="feedback-grid"></div>
+                </section>
+
+                <!-- ── Tab: System Stats ─────────────────────────────── -->
+                <section id="stats" class="view-section">
+                    <h2 class="mb-20">Operational Telemetry</h2>
                     <div class="stats-grid">
                         <div class="stat-card glass-card">
                             <div class="stat-icon"><i class="fa-solid fa-database"></i></div>
                             <div class="stat-details">
-                                <h4 class="stat-title">Total Incidents</h4>
+                                <h4 class="stat-title">Vector Incidents</h4>
                                 <p class="stat-value" id="stat-total-incidents">--</p>
+                                <span class="stat-sub">Qdrant Cloud</span>
                             </div>
                         </div>
                         <div class="stat-card glass-card">
@@ -132,6 +303,7 @@
                             <div class="stat-details">
                                 <h4 class="stat-title">Approved Feedback</h4>
                                 <p class="stat-value" id="stat-approved">--</p>
+                                <span class="stat-sub">Ingested to KB</span>
                             </div>
                         </div>
                         <div class="stat-card glass-card">
@@ -139,15 +311,142 @@
                             <div class="stat-details">
                                 <h4 class="stat-title">Pending Review</h4>
                                 <p class="stat-value" id="stat-pending">--</p>
+                                <span class="stat-sub">Awaiting approval</span>
+                            </div>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon green"><i class="fa-solid fa-diagram-project"></i></div>
+                            <div class="stat-details">
+                                <h4 class="stat-title">Agent</h4>
+                                <p class="stat-value" style="font-size:1.1rem">LangGraph</p>
+                                <span class="stat-sub">5-node agentic loop</span>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                <!-- ── Tab: Pricing ──────────────────────────────────── -->
+                <section id="pricing" class="view-section">
+                    <div class="pricing-hero">
+                        <h2>Simple, Transparent Pricing</h2>
+                        <p class="subtitle">Start free. Upgrade when you need more.</p>
+                    </div>
+
+                    <div class="pricing-grid">
+                        <!-- Free Card -->
+                        <div class="pricing-card glass-card">
+                            <div class="pricing-header">
+                                <h3>Free</h3>
+                                <div class="pricing-amount">
+                                    <span class="price">$0</span>
+                                    <span class="period">/ month</span>
+                                </div>
+                            </div>
+                            <ul class="pricing-features">
+                                <li><i class="fa-solid fa-check"></i> 10 analyses / day</li>
+                                <li><i class="fa-solid fa-check"></i> LangGraph agentic RCA</li>
+                                <li><i class="fa-solid fa-check"></i> Qdrant Cloud retrieval</li>
+                                <li><i class="fa-solid fa-check"></i> Ragas evaluation scores</li>
+                                <li><i class="fa-solid fa-check"></i> BYOK (bring your own key)</li>
+                                <li class="muted"><i class="fa-solid fa-xmark"></i> Unlimited analyses</li>
+                                <li class="muted"><i class="fa-solid fa-xmark"></i> Priority queue</li>
+                                <li class="muted"><i class="fa-solid fa-xmark"></i> Export reports</li>
+                            </ul>
+                            <button class="btn btn-secondary w-full" disabled>Current Plan</button>
+                        </div>
+
+                        <!-- Pro Card -->
+                        <div class="pricing-card glass-card pro">
+                            <div class="pro-badge">Most Popular</div>
+                            <div class="pricing-header">
+                                <h3>Pro</h3>
+                                <div class="pricing-amount">
+                                    <span class="price">$9</span>
+                                    <span class="period">/ month</span>
+                                </div>
+                            </div>
+                            <ul class="pricing-features">
+                                <li><i class="fa-solid fa-check"></i> <strong>Unlimited</strong> analyses</li>
+                                <li><i class="fa-solid fa-check"></i> LangGraph agentic RCA</li>
+                                <li><i class="fa-solid fa-check"></i> Qdrant Cloud retrieval</li>
+                                <li><i class="fa-solid fa-check"></i> Ragas evaluation scores</li>
+                                <li><i class="fa-solid fa-check"></i> BYOK (bring your own key)</li>
+                                <li><i class="fa-solid fa-check"></i> Priority queue</li>
+                                <li><i class="fa-solid fa-check"></i> PDF report export</li>
+                                <li><i class="fa-solid fa-check"></i> Email support</li>
+                            </ul>
+                            <div class="form-group">
+                                <input type="email" id="checkout-email" class="input-field" placeholder="your@email.com">
+                            </div>
+                            <button class="btn btn-primary w-full" id="btn-checkout">
+                                <i class="fa-brands fa-stripe"></i> Upgrade to Pro — $9/mo
+                            </button>
+                            <p class="pricing-note">Powered by Stripe · Cancel anytime</p>
+                        </div>
+                    </div>
+                </section>
+
             </div>
         </main>
     </div>
 
-    <!-- Modal for Feedback Correction -->
+    <!-- ── Model Settings Panel (Slide-out) ───────────────────────── -->
+    <div class="settings-overlay" id="settings-overlay"></div>
+    <div class="settings-panel" id="settings-panel">
+        <div class="settings-header">
+            <h3><i class="fa-solid fa-sliders"></i> Model Settings</h3>
+            <button class="btn-close" id="btn-close-settings"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="settings-body">
+            <p class="settings-desc">Select a provider and paste your API key (BYOK). Your key is stored only in your browser's localStorage — never sent to our servers except as part of your analysis request.</p>
+
+            <div class="form-group">
+                <label>LLM Provider</label>
+                <div class="provider-tabs">
+                    <button class="provider-tab active" data-provider="google">
+                        <i class="fa-brands fa-google"></i> Google
+                    </button>
+                    <button class="provider-tab" data-provider="openai">
+                        <i class="fa-solid fa-robot"></i> OpenAI
+                    </button>
+                    <button class="provider-tab" data-provider="anthropic">
+                        <i class="fa-solid fa-a"></i> Anthropic
+                    </button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="settings-model">Model</label>
+                <select id="settings-model" class="input-field select-field"></select>
+            </div>
+
+            <div class="form-group">
+                <label for="settings-api-key">API Key <span class="label-optional">(optional — uses server key if blank)</span></label>
+                <div class="key-input-wrap">
+                    <input type="password" id="settings-api-key" class="input-field" placeholder="sk-... or AI...">
+                    <button class="btn-eye" id="btn-toggle-key" title="Toggle visibility">
+                        <i class="fa-solid fa-eye"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="settings-email">Your Email <span class="label-optional">(for plan tracking)</span></label>
+                <input type="email" id="settings-email" class="input-field" placeholder="you@company.com">
+            </div>
+
+            <div class="settings-footer">
+                <button class="btn btn-secondary" id="btn-clear-settings">
+                    <i class="fa-solid fa-trash"></i> Clear Saved Settings
+                </button>
+                <button class="btn btn-primary" id="btn-save-settings">
+                    <i class="fa-solid fa-floppy-disk"></i> Save Settings
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── Correction Modal ───────────────────────────────────────── -->
     <div id="correction-modal" class="modal-overlay hidden">
         <div class="modal glass-modal">
             <div class="modal-header">
@@ -156,17 +455,14 @@
             </div>
             <div class="modal-body">
                 <p class="mb-15">Please correct the AI's diagnosis so the system can learn from its mistake.</p>
-                
                 <div class="form-group">
                     <label>Corrected Root Cause</label>
                     <textarea id="correction-root-cause" rows="3" placeholder="What was the actual root cause?"></textarea>
                 </div>
-                
                 <div class="form-group">
                     <label>Corrected Fix</label>
                     <textarea id="correction-fix" rows="3" placeholder="How was it actually fixed?"></textarea>
                 </div>
-
                 <div class="form-group">
                     <label>Additional Notes (Optional)</label>
                     <input type="text" id="correction-notes" class="input-field" placeholder="Any other context...">
@@ -179,7 +475,7 @@
         </div>
     </div>
 
-    <!-- Toast Notification Container -->
+    <!-- ── Toast Container ────────────────────────────────────────── -->
     <div id="toast-container" class="toast-container"></div>
 
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
